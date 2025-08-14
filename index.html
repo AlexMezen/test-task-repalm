@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Картка товару - Інтернет-магазин</title>
+    <meta name="description" content="Картка товару з детальною інформацією та можливістю додавання в кошик">
+     
+    
+  <link rel="stylesheet" href="style-card.css">
+  <link rel="stylesheet" href="style-header.css">
+</head>
+<body>
+   <header role="banner">
+        <nav class="main-navigation" role="navigation" aria-label="Головне меню сайту">
+            <div class="main-navigation__container">
+                <ul class="main-navigation__menu" role="menubar">
+                    <li class="main-navigation__item" role="none">
+                        <a 
+                            href="#" 
+                            class="main-navigation__link" 
+                            role="menuitem"
+                            aria-current="page"
+                        >
+                            Головна
+                        </a>
+                    </li>
+                    
+                    <li 
+                        class="main-navigation__item main-navigation__item--has-submenu" 
+                        role="none"
+                    >
+                        <a 
+                            href="#" 
+                            class="main-navigation__link" 
+                            role="menuitem"
+                            aria-haspopup="true"
+                            aria-expanded="false"
+                        >
+                            Продукти
+                            <span class="sr-only">(має підменю)</span>
+                        </a>
+                        <ul 
+                            class="main-navigation__submenu" 
+                            role="menu"
+                            aria-label="Категорії продуктів"
+                        >
+                            <li class="main-navigation__submenu-item" role="none">
+                                <a 
+                                    href="#" 
+                                    class="main-navigation__submenu-link" 
+                                    role="menuitem"
+                                >
+                                    Ноутбуки
+                                </a>
+                            </li>
+                            <li class="main-navigation__submenu-item" role="none">
+                                <a 
+                                    href="#" 
+                                    class="main-navigation__submenu-link" 
+                                    role="menuitem"
+                                >
+                                    Телефони
+                                </a>
+                            </li>
+                            <li class="main-navigation__submenu-item" role="none">
+                                <a 
+                                    href="#" 
+                                    class="main-navigation__submenu-link" 
+                                    role="menuitem"
+                                >
+                                    Планшети
+                                </a>
+                            </li>
+                            <li class="main-navigation__submenu-item" role="none">
+                                <a 
+                                    href="#" 
+                                    class="main-navigation__submenu-link" 
+                                    role="menuitem"
+                                >
+                                    Аксесуари
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                    
+                    <li 
+                        class="main-navigation__item main-navigation__item--has-submenu" 
+                        role="none"
+                    >
+                        <a 
+                            href="#" 
+                            class="main-navigation__link" 
+                            role="menuitem"
+                            aria-haspopup="true"
+                            aria-expanded="false"
+                        >
+                            Послуги
+                            <span class="sr-only">(має підменю)</span>
+                        </a>
+                        <ul 
+                            class="main-navigation__submenu" 
+                            role="menu"
+                            aria-label="Наші послуги"
+                        >
+                            <li class="main-navigation__submenu-item" role="none">
+                                <a 
+                                    href="#" 
+                                    class="main-navigation__submenu-link" 
+                                    role="menuitem"
+                                >
+                                    Доставка
+                                </a>
+                            </li>
+                            <li class="main-navigation__submenu-item" role="none">
+                                <a 
+                                    href="#" 
+                                    class="main-navigation__submenu-link" 
+                                    role="menuitem"
+                                >
+                                    Гарантія
+                                </a>
+                            </li>
+                            <li class="main-navigation__submenu-item" role="none">
+                                <a 
+                                    href="#" 
+                                    class="main-navigation__submenu-link" 
+                                    role="menuitem"
+                                >
+                                    Технічна підтримка
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                    
+                    <li class="main-navigation__item" role="none">
+                        <a 
+                            href="#" 
+                            class="main-navigation__link" 
+                            role="menuitem"
+                        >
+                            Про нас
+                        </a>
+                    </li>
+                    
+                    <li class="main-navigation__item" role="none">
+                        <a 
+                            href="#" 
+                            class="main-navigation__link" 
+                            role="menuitem"
+                        >
+                            Контакти
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+
+    <div class="demo-container">
+        <article class="product-card" role="article" aria-labelledby="product-title">
+            <header class="product-card__header">
+                <img 
+                    class="product-card__image" 
+                    src="assets/img1.webp" 
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                >
+                <button 
+                    class="product-card__favorite-button" 
+                    type="button"
+                    aria-label="Додати до улюблених товарів"
+                    title="Додати до улюблених"
+                >
+                    <span aria-hidden="true">♡</span>
+                </button>
+            </header>
+
+            <div class="product-card__content">
+                <h2 class="product-card__title" id="product-title">
+                    Смартфон iPhone 15 Pro
+                </h2>
+                
+                <p class="product-card__description">
+                    Найновіший флагманський смартфон з потужним процесором A17 Pro та професійною камерою для створення неймовірних фото
+                </p>
+                
+                <div class="product-card__pricing" role="group" aria-label="Інформація про ціну">
+                    <span class="product-card__old-price" aria-label="Попередня ціна">
+                        <span class="sr-only">Було:</span>45 999 ₴
+                    </span>
+                    <span class="product-card__current-price" aria-label="Поточна ціна">
+                        <span class="sr-only">Зараз:</span>39 999 ₴
+                    </span>
+                </div>
+                
+                <button 
+                    class="product-card__add-to-cart-button" 
+                    type="button"
+                    aria-describedby="product-title"
+                >
+                    <span aria-hidden="true">🛒</span>
+                    Додати в кошик
+                </button>
+            </div>
+        </article>
+    </div>
+    </main>
+</body>
+</html>
